@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "name": "untitled-music-short-0801-0900",
+  "kind": "music_short",
+  "mode": "child",
+  "childManaged": false,
+  "keyType": "bundle-name",
+  "urlTemplate": "https://untitled-world.github.io/untitled-music-short-0801-0900/{path}",
+  "deliveryBaseUrl": "https://untitled-world.github.io/untitled-music-short-0801-0900/",
+  "status": "ready"
+}
